@@ -1,0 +1,15 @@
+
+{
+  "goalplanner": {
+    "name": "GoalPlanner Professional",
+    "version": "2.5.0",
+    "releaseDate": "2026-12-11",
+    "releaseUrl": "https://github.com/sorooshboy98/SoftwareFiles/releases/tag/v2.5.0",
+    "downloadUrl": "https://github.com/sorooshboy98/SoftwareFiles/releases/download/v2.5.0/GoalPlanner_Professional_2_5_0.hta",
+    "iconUrl": "https://github.com/sorooshboy98/SoftwareFiles/releases/download/v2.5.0/GoalPlanner.ico",
+    "changelog": [
+      "Initial public release",
+      "Application icon included"
+    ]
+  }
+}
